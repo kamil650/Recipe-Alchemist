@@ -1,0 +1,6 @@
+{
+  "name": "Recipe Alchemist",
+  "description": "Culinary database engine and food chemistry optimizer. Transmutes leftover ingredients or refrigerator photos into perfectly balanced, zero-waste recipes using strict flavor profile chemistry analysis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
